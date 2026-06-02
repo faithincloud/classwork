@@ -1,0 +1,40 @@
+#augmented assignment operators
+# 1. add and assing(+=)
+a=12
+a+=5 # a=a+5
+print(a)
+#subtract and assign operators
+x=23
+x-=11
+print(x)
+#1. equal to (==)
+b=34
+c=34
+print(b==c)
+#2. greater than (>)
+print(b>c)
+#3. greater than or equal to(>=)
+print(c>=b)
+#4. not equal to (!=)
+print(b!=c)
+
+
+#logiical operators
+#logical and
+print(b==c and b>c)
+print(b==c and b>=c)
+# logical or
+print(b==c or b>c)
+
+print(not(b==c))
+
+# identity operands
+a="alice"
+e="alice"
+d=a
+print(a is  d)
+print(d is  e)
+
+mylist=[1,2,3,4]
+print(3 in mylist)
+print(7 not in mylist)
